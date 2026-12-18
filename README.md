@@ -68,7 +68,7 @@ This was a group project by **Group 3** for Cloud Computing (Fall 2026) at Conco
 - **Q5, Pilot plan:** the pilot scope, the 16-week timeline, and the tests and success criteria
 - **The slide deck:** designing and building all 19 slides
 
-The rest of Group 3 covered Q1 (application evaluation) and Q4 (business case).
+The rest of Group 3 covered Q1 (application evaluation) and Q4 (business case) and handled the Tables.
 
 ## Skills shown
 
