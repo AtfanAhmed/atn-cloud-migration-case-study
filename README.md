@@ -1,5 +1,7 @@
 # ATN Cloud Migration Case Study
 
+*This was built during the term as a course project and uploaded to GitHub at the end of the term, so the history here starts with a single upload.*
+
 This is a cloud migration proposal for **ATN**, a telecom equipment supplier. Years of acquisitions and a merger left ATN with about 320 overlapping applications spread across four data centres. We wrote it as a competitive consulting bid for a university Cloud Computing course, with our group, **Group 3**, playing the role of a cloud consulting firm.
 
 > **Class role-play:** This is a university group assignment (Concordia University of Edmonton, Fall 2026). In the simulated bid, our group played **IBM Consulting**. This work is **not** affiliated with, produced by, or endorsed by IBM. ATN is the case-study company from Erl, Puttini and Mahmood (2013), *Cloud Computing: Concepts, Technology & Architecture*. All costs and savings are planning estimates based on the assumptions stated in the report.
